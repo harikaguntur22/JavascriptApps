@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Please signup here!!!</h2>
+    <form>
+      <table border="2">
+        <tr>
+          <td>Enter UserName:</td>
+          <td><input type="text" id="username" /></td>
+        </tr>
+        <tr>
+          <td>Enter Password:</td>
+          <td><input type="password" id="password" /></td>
+        </tr>
+        <tr>
+          <td>Confirm Password:</td>
+          <td><input type="password" id="Confirm" /></td>
+        </tr>
+        <tr>
+          <td>Select Gender:</td>
+          <td>
+            <input type="radio" id="gender" value="Male" id="male" />
+            <label for="male">Male</label>
+            <input type="radio" name="gender" value="Female" id="female" />
+            <label for="female">Female</label>
+          </td>
+        </tr>
+        <tr>
+          <td>Enter MobileNumber:</td>
+          <td><input type="number" id="phone" /></td>
+        </tr>
+        <tr>
+          <td>Enter DOB:</td>
+          <td><input type="date" id="dob" /></td>
+        </tr>
+        <tr>
+          <td>Enter Address:</td>
+          <td><textarea id="address" rows="8"></textarea></td>
+        </tr>
+        <tr>
+          <td>Select Qualification:</td>
+          <td>
+            <select id="qualification">
+              <option value="Select">Select</option>
+              <option value="Bachelors">Bachelors</option>
+              <option value="Masters">Masters</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Choose your Skills:</td>
+          <td>
+            <select id="skills" multiple class="skills-box">
+              <option value="Java">Java</option>
+              <option value="HTML5">HTML5</option>
+              <option value="CSS3">CSS3</option>
+              <option value="JavaScript">JavaScript</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Prefered Shift:</td>
+          <td>
+            <input type="checkbox" name="shift" value="Day" /> DayShift
+            <input type="checkbox" name="shift" value="Night" /> NightShift
+            <input type="checkbox" name="shift" value="Both" />
+            DayShift/NightSHIFT
+          </td>
+        </tr>
+        <tr>
+          <td>Upload your resume:</td>
+          <td><input type="file" id="resume" /></td>
+        </tr>
+        <tr>
+          <td colspan="2" class="center-btn">
+            <button type="submit" id="registerBtn">Register</button>
+            <button type="reset">reset</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>

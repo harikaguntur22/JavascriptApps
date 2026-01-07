@@ -1,0 +1,20 @@
+var empid = 1001;
+console.log(typeof empid);
+var salary = 4500.99;
+console.log(typeof salary);
+var mbenefit;
+console.log(typeof mbenefit);
+var pf = null;
+console.log(typeof null);
+var emp = ["hr", "manager", "devveloper"];
+console.log(typeof emp);
+var custinfo = { cid: 3001, cname: "hari", caddress: "Guntur" };
+console.log(typeof custinfo);
+// advanced datatypes (yes)
+var tcsturnover = BigInt(915785859765455544545);
+console.log(typeof tcsturnover);
+var pname = Symbol("Samsung");
+console.log(typeof pname);
+var pname1 = Symbol("Samsung");
+console.log(typeof pname1);
+console.log(pname == pname1);
